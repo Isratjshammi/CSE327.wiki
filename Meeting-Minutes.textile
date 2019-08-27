@@ -1,0 +1,27 @@
+Date/Location: 20-07-2019, SAC 203
+Attendees: Mainul (MN), Ruhi (RI) , Shammi (SM)
+Start Time: [exact!]
+End Time: [exact!]
+
+Decisions
+=========
+* Pycharm will be used as programming language
+* everyone opened Slack, trello, git, github wiki account.
+* (SM)  opened Trello board and invited others.
+* (SM) Created slack , openedd channel and invited others.
+* (SM) created git and github wiki and invited others.
+*  (SM) and (RI) came up with PEP 8 and PEP 257.
+* (MN) came up with Python unittests and  pytest. 
+
+Actions
+=======
+* (MN)will do all the application,admin, cart etc code.
+* (SM) will do the frontend work.
+*  (RI)will do the database.
+
+Action	Allocated team member(s)	deadline
+Back End	MN	25/08/2019
+Front end	RC	15/08/2019
+database	RI	08/08/2019
+
+
