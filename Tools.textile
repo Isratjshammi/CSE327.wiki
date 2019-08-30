@@ -1,0 +1,18 @@
+Tools
+
+Communication tools 
+
+slack 
+
+work tracking tool
+
+Trello
+
+version control tool
+
+Github
+
+cross-platform web server
+
+Xampp
+
